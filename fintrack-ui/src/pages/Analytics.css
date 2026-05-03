@@ -1,0 +1,178 @@
+.analytics-page {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.analytics-page-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.analytics-section {
+    padding: 1.75rem;
+    border-radius: var(--radius-xl);
+}
+
+.analytics-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.analytics-section-title {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.analytics-section-title h2 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.section-icon {
+    color: var(--primary);
+}
+
+.drift-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.drift-controls .form-label {
+    margin: 0;
+    white-space: nowrap;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.form-input.compact {
+    padding: 0.45rem 0.75rem;
+    font-size: 0.875rem;
+    min-width: 200px;
+}
+
+/* ── Drift Summary Row ── */
+.drift-summary-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.drift-summary-item {
+    padding: 0.875rem 1rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.drift-summary-item strong {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 1rem;
+}
+
+.glass-panel-inner {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--glass-border);
+}
+
+/* ── Drift Chart ── */
+.drift-chart-shell {
+    margin-top: 0.5rem;
+}
+
+/* ── Analytics Empty ── */
+.analytics-empty {
+    padding: 3rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* ── Recurring Patterns ── */
+.patterns-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.pattern-card {
+    padding: 1.25rem;
+    border-radius: var(--radius-lg);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pattern-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.pattern-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.pattern-merchant {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 0.2rem;
+}
+
+.pattern-badges {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    align-items: flex-end;
+}
+
+.pattern-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.pattern-stats > div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.pattern-stats strong {
+    font-size: 0.95rem;
+}
+
+/* Confidence badge colors */
+.badge-conf-high {
+    background: rgba(20, 184, 166, 0.15);
+    color: var(--success);
+    border: 1px solid rgba(20, 184, 166, 0.3);
+}
+
+.badge-conf-mid {
+    background: rgba(245, 158, 11, 0.15);
+    color: var(--warning);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.badge-conf-low {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+    border: 1px solid rgba(239, 68, 68, 0.25);
+}

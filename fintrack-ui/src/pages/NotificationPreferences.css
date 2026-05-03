@@ -1,0 +1,216 @@
+.prefs-page {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.prefs-page-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.prefs-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.prefs-saved-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--success);
+    font-size: 0.875rem;
+    font-weight: 500;
+    animation: fadeIn 0.3s ease;
+}
+
+/* ── Grid layout ── */
+.prefs-grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    align-items: start;
+    gap: 1.5rem;
+}
+
+@media (max-width: 900px) {
+    .prefs-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.prefs-toggles {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* ── Group card ── */
+.prefs-group {
+    padding: 1.5rem;
+    border-radius: var(--radius-xl);
+}
+
+.prefs-group-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 1.25rem;
+    color: var(--text-primary);
+}
+
+.prefs-group-icon {
+    color: var(--primary);
+}
+
+.prefs-toggle-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.prefs-toggle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0;
+    cursor: pointer;
+    border-bottom: 1px solid var(--glass-border);
+    transition: background 0.1s;
+}
+
+.prefs-toggle-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.prefs-toggle-row:first-child {
+    padding-top: 0;
+}
+
+.prefs-toggle-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.prefs-toggle-label {
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.prefs-toggle-desc {
+    line-height: 1.4;
+}
+
+/* ── Toggle Switch ── */
+.toggle-switch {
+    flex-shrink: 0;
+    width: 46px;
+    height: 26px;
+    border-radius: 999px;
+    position: relative;
+    transition: background 0.25s ease;
+    cursor: pointer;
+    outline: none;
+}
+
+.toggle-switch:focus-visible {
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.4);
+}
+
+.toggle-switch.on {
+    background: var(--primary);
+}
+
+.toggle-switch.off {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.toggle-thumb {
+    position: absolute;
+    top: 3px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #fff;
+    transition: left 0.25s ease;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.toggle-switch.on .toggle-thumb {
+    left: 23px;
+}
+
+.toggle-switch.off .toggle-thumb {
+    left: 3px;
+}
+
+/* ── Sidebar ── */
+.prefs-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.prefs-digest-card,
+.prefs-summary-card {
+    padding: 1.5rem;
+    border-radius: var(--radius-xl);
+}
+
+/* ── Summary list ── */
+.prefs-summary-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.prefs-summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.5rem 0;
+    font-size: 0.82rem;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.prefs-summary-row:last-child {
+    border-bottom: none;
+}
+
+.prefs-summary-row.disabled {
+    opacity: 0.45;
+}
+
+.badge-success-sm {
+    font-size: 0.7rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    background: rgba(20, 184, 166, 0.15);
+    color: var(--success);
+    border: 1px solid rgba(20, 184, 166, 0.3);
+    font-weight: 600;
+}
+
+.badge-muted-sm {
+    font-size: 0.7rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text-muted);
+    border: 1px solid var(--glass-border);
+    font-weight: 600;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to   { opacity: 1; transform: translateY(0); }
+}

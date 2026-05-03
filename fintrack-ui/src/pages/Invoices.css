@@ -1,0 +1,133 @@
+.invoices-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.inv-header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.inv-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.inv-tabs {
+    display: flex;
+    gap: 1rem;
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 0.5rem;
+}
+
+.inv-tab {
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    border-bottom: 2px solid transparent;
+    transition: all var(--transition-fast);
+}
+
+.inv-tab:hover {
+    color: var(--text-primary);
+}
+
+.inv-tab.active {
+    color: var(--accent-primary);
+    border-bottom-color: var(--accent-primary);
+}
+
+.inv-grid {
+    padding: 1.5rem;
+}
+
+.inv-table-header {
+    display: flex;
+    padding: 0 1rem 1rem;
+    border-bottom: 1px solid var(--glass-border);
+    font-weight: 500;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.col-id {
+    flex: 1.5;
+}
+
+.col-vendor {
+    flex: 2;
+}
+
+.col-amount {
+    flex: 1;
+    text-align: right;
+}
+
+.col-due {
+    flex: 1;
+    text-align: right;
+}
+
+.col-status {
+    flex: 1.5;
+    text-align: center;
+}
+
+.col-actions {
+    flex: 1.5;
+}
+
+.inv-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.inv-row {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: background var(--transition-fast);
+}
+
+.inv-row:last-child {
+    border-bottom: none;
+}
+
+.inv-row:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.inv-row .col-id {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.inv-subtext {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.inv-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-secondary);
+}
+
+.bg-info-light {
+    background: rgba(59, 130, 246, 0.15);
+}
+
+.text-info {
+    color: var(--info);
+}

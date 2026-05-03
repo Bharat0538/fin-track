@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.2.3</version>
+        <relativePath/> <!-- lookup parent from repository -->
+    </parent>
+
+    <groupId>com.fintrack</groupId>
+    <artifactId>fintrack</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>fintrack</name>
+    <description>FinTrack — Unified Financial Management Platform</description>
+
+    <modules>
+        <module>fintrack-common</module>
+        <module>fintrack-auth</module>
+        <module>fintrack-app</module>
+        <module>fintrack-expense</module>
+        <module>fintrack-invoice</module>
+        <module>fintrack-budget</module>
+        <module>fintrack-personal</module>
+        <module>fintrack-savings</module>
+        <module>fintrack-split</module>
+        <module>fintrack-tax</module>
+        <module>fintrack-subscription</module>
+        <module>fintrack-report</module>
+        <module>fintrack-cashflow</module>
+        <module>fintrack-notification</module>
+        <module>fintrack-vendor</module>
+        <module>fintrack-category</module>
+        <module>fintrack-analytics</module>
+        <!-- Domain modules will be added in subsequent phases -->
+    </modules>
+
+    <properties>
+        <java.version>17</java.version>
+        <spring-boot.version>3.2.3</spring-boot.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <!-- Define internal module versions -->
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-common</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-auth</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-app</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-expense</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-invoice</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-budget</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-personal</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-savings</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-split</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-tax</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-subscription</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-report</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-cashflow</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-notification</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-vendor</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-category</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fintrack</groupId>
+                <artifactId>fintrack-analytics</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+
+            <!-- Library for mapping Postgres arrays -->
+            <dependency>
+                <groupId>io.hypersistence</groupId>
+                <artifactId>hypersistence-utils-hibernate-63</artifactId>
+                <version>3.7.3</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+</project>

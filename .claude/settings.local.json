@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for module in fintrack-expense fintrack-notification fintrack-invoice fintrack-budget)",
+      "Bash(do)",
+      "Bash(echo \"=== $module Java files ===\")",
+      "Read(//Users/bharatahirwar/Projects/Intellij/fin-track/**)",
+      "Bash(done)",
+      "Bash(ls:*)",
+      "Bash(for module in fintrack-personal fintrack-auth fintrack-common fintrack-app)",
+      "Bash(for module in fintrack-savings fintrack-split fintrack-tax fintrack-subscription fintrack-report fintrack-cashflow fintrack-vendor)",
+      "Bash(grep:*)"
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+.personal-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.pf-header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pf-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.pf-overview-card {
+    padding: 2rem;
+    background: linear-gradient(135deg, rgba(30, 30, 34, 0.8) 0%, rgba(20, 20, 22, 0.9) 100%);
+    border: 1px solid var(--glass-border);
+}
+
+.pf-overview-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pf-total-balance span {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.pf-total-balance h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-top: 0.25rem;
+    background: var(--text-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.pf-quick-stats {
+    display: flex;
+    gap: 2rem;
+}
+
+.pf-stat {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.text-success {
+    color: var(--success);
+}
+
+.text-danger {
+    color: var(--danger);
+}
+
+.bg-success-light {
+    background: rgba(16, 185, 129, 0.15);
+}
+
+.bg-danger-light {
+    background: rgba(239, 68, 68, 0.15);
+}
+
+.pf-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 2rem;
+}
+
+.analytics-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.analytics-card {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.analytics-card h3 {
+    font-size: 1.1rem;
+}
+
+.analytics-panel {
+    padding: 1.25rem;
+}
+
+.chart-shell {
+    min-height: 260px;
+}
+
+.chart-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+}
+
+.insight-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.insight-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.9rem 1rem;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.insight-row h4 {
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+}
+
+.insight-row span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.empty-state-small {
+    padding: 3rem 1.5rem;
+    text-align: center;
+    border-radius: var(--radius-lg);
+    border: 1px dashed var(--glass-border);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.account-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.account-card {
+    padding: 1.5rem;
+    transition: transform var(--transition-fast);
+}
+
+.account-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(99, 102, 241, 0.3);
+}
+
+.account-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.account-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    background: rgba(99, 102, 241, 0.15);
+    color: var(--accent-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.account-info h4 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.text-sm {
+    font-size: 0.875rem;
+}
+
+.text-xs {
+    font-size: 0.75rem;
+}
+
+.account-balance {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.account-footer {
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Transactions Column */
+.transaction-history {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.tx-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.tx-row {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    background: rgba(30, 30, 34, 0.4);
+    transition: background var(--transition-fast);
+}
+
+.tx-row:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.tx-icon-sm {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1.25rem;
+}
+
+.tx-row-details {
+    flex: 1;
+}
+
+.tx-row-details h4 {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 0.15rem;
+}
+
+.tx-row-meta {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.tx-row-amount {
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+    .pf-grid,
+    .analytics-card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pf-overview-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+}

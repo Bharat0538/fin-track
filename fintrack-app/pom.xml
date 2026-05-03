@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.fintrack</groupId>
+        <artifactId>fintrack</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>fintrack-app</artifactId>
+    <packaging>jar</packaging>
+    <name>fintrack-app</name>
+    <description>Spring Boot entry point for FinTrack platform</description>
+
+    <dependencies>
+        <!-- FinTrack Modules -->
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-auth</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-expense</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-invoice</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-budget</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-personal</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-savings</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-split</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-tax</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-subscription</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-report</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-cashflow</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-notification</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-vendor</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-category</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fintrack</groupId>
+            <artifactId>fintrack-analytics</artifactId>
+        </dependency>
+
+        <!-- Spring Boot Web & Data -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-jpa</artifactId>
+        </dependency>
+
+        <!-- Database & Migrations -->
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.flywaydb</groupId>
+            <artifactId>flyway-core</artifactId>
+        </dependency>
+
+        <!-- Redis & Actuator for Production Readiness -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-redis</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-actuator</artifactId>
+        </dependency>
+
+        <!-- Utilities -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <optional>true</optional>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <mainClass>com.fintrack.app.FinTrackApplication</mainClass>
+                    <excludes>
+                        <exclude>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                        </exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

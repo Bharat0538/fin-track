@@ -1,0 +1,244 @@
+.expenses-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.analytics-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.analytics-card {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.exp-charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.analytics-panel {
+    padding: 1.25rem;
+}
+
+.chart-shell {
+    min-height: 260px;
+}
+
+.chart-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+}
+
+.insight-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.insight-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.9rem 1rem;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.insight-row h4 {
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+}
+
+.insight-row span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.exp-header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.exp-tabs {
+    display: flex;
+    gap: 1rem;
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 0.5rem;
+}
+
+.exp-tab {
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    border-bottom: 2px solid transparent;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: -0.5rem;
+}
+
+.exp-tab:hover {
+    color: var(--text-primary);
+}
+
+.exp-tab.active {
+    color: var(--accent-primary);
+    border-bottom-color: var(--accent-primary);
+}
+
+.exp-counter {
+    background: var(--danger);
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: var(--radius-full);
+}
+
+.exp-grid {
+    padding: 1.5rem;
+}
+
+.exp-table-header {
+    display: flex;
+    padding: 0 1rem 1rem;
+    border-bottom: 1px solid var(--glass-border);
+    font-weight: 500;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.col-desc {
+    flex: 2;
+}
+
+.col-date {
+    flex: 1;
+}
+
+.col-amount {
+    flex: 1;
+    text-align: right;
+}
+
+.col-status {
+    flex: 1;
+    text-align: right;
+}
+
+.exp-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.exp-row {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: background var(--transition-fast);
+}
+
+.exp-row:last-child {
+    border-bottom: none;
+}
+
+.exp-row:hover {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.exp-row .col-desc {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.exp-merchant {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.exp-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-secondary);
+}
+
+.empty-state-list {
+    padding: 4rem 2rem;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+/* Approvals Grid */
+.approvals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.approval-card {
+    padding: 1.5rem;
+    transition: transform var(--transition-normal);
+}
+
+.approval-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.approval-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.user-avatar-sm {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-full);
+    background: var(--bg-tertiary);
+    color: var(--accent-primary);
+}
+
+.approval-meta {
+    display: flex;
+    flex-direction: column;
+}
+
+.approval-amount h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.approval-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+@media (max-width: 1024px) {
+    .analytics-card-grid,
+    .exp-charts-grid {
+        grid-template-columns: 1fr;
+    }
+}
